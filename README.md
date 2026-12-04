@@ -54,7 +54,7 @@ mpremote fs cp -r hello42 :apps/ && mpremote reset   # or: make push
 ## 🔗 Official Docs & Guides
 
 * **Repo Guides:** [`LunchingWithTildagon.md`](./LunchingWithTildagon.md) | [`GitWorkflow.md`](./GitWorkflow.md) (Forking, Branching & PR Guide)
-* **Main Docs & Assembly:** [tildagon.badge.emfcamp.org](https://tildagon.badge.emfcamp.org/) | [Assembly Guide](https://tildagon.badge.emfcamp.org/using-the-badge/assembly/) | [Web Flasher](https://tildagon.badge.emfcamp.org/using-the-badge/updating/)
+* **Main Docs & Assembly:** [tildagon.badge.emfcamp.org](https://tildagon.badge.emfcamp.org/) | [Assembly Guide](https://tildagon.badge.emfcamp.org/using-the-badge/tildagon-assembly/) | [Web Flasher](https://tildagon.badge.emfcamp.org/using-the-badge/updating/)
 * **MicroPython App APIs:** [Write a Tildagon OS App](https://tildagon.badge.emfcamp.org/tildagon-apps/development/) | [Community Apps](https://apps.badge.emfcamp.org/)
 * **Using Lab Hexpansions:** [Hexpansion Pinouts & Docs](https://tildagon.badge.emfcamp.org/hexpansions/)
 * **Wrap-Up (Design Your Own PCB):** [Creating Hexpansions Guide (by kliment)](https://tildagon.badge.emfcamp.org/hexpansions/creating-hexpansions/) | [OG KiCad Hexpansion Repo](https://github.com/emfcamp/badge-2024-hardware/tree/main/hexpansion)
