@@ -1,0 +1,8 @@
+[app]
+name = "Morse Code"
+category = "42Berlin"
+menu = "main"
+wifi = false
+
+[entry]
+class = "MorseApp"
